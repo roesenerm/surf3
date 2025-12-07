@@ -1,0 +1,12 @@
+surfenv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+.env
+env/
+venv/
+.vscode/
+.idea/
+*.log
